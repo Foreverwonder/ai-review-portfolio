@@ -69,4 +69,4 @@
 ## 联系方式
 
 - GitHub：[Foreverwonder](https://github.com/Foreverwonder)
-- 邮箱 / 微信：通过 GitHub Issue / Profile 联系
+- 邮箱：[idea_use@163.com](mailto:idea_use@163.com)
